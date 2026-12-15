@@ -1,0 +1,9 @@
+git clone https://github.com/TUO_USERNAME/daily-kids-coloring-book.git
+cd daily-kids-coloring-book
+
+mkdir -p .github/workflows assets
+# Inserisci qui .github/workflows/daily-coloring-book.yml e daily_coloring_book.py
+
+git add .
+git commit -m "Add daily coloring book generator workflow and script"
+git push origin main
