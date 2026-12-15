@@ -1,0 +1,40 @@
+name: Daily Kids Coloring Book Generator
+
+on:
+  schedule:
+    - cron: "0 7 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  generate-book:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: "pip"
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install pillow
+
+      - name: Run daily coloring book generator
+        run: |
+          python daily_coloring_book.py
+
+      - name: Upload generated PDF and metadata
+        uses: actions/upload-artifact@v4
+        with:
+          name: coloring-book-${{ github.run_number }}
+          path: |
+            output/*.pdf
+            output/*.json
+          retention-days: 14
