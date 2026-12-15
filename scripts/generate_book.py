@@ -217,49 +217,179 @@ def draw_title_page(title: str, subtitle: str) -> Image.Image:
     return page
 
 
-def draw_fallback_page(page_number: int, label_text: str, rng: random.Random) -> Image.Image:
+def draw_fallback_page(page_number: int, label_text: str, rng: random.Random, theme: str) -> Image.Image:
+    """Create original, theme-specific printable line art instead of generic geometry."""
     img = Image.new("RGB", (PAGE_WIDTH, PAGE_HEIGHT), "white")
-    draw = ImageDraw.Draw(img)
-
-    margin = 220
-    left, top = margin, margin
-    right, bottom = PAGE_WIDTH - margin, PAGE_HEIGHT - margin
-
-    draw.rectangle([left, top, right, bottom], outline="black", width=14)
-    draw.rectangle([left + 36, top + 36, right - 36, bottom - 36], outline="black", width=6)
-
-    cx, cy = PAGE_WIDTH // 2, PAGE_HEIGHT // 2
-    shape_choice = (page_number + rng.randint(0, 3)) % 4
-
-    if shape_choice == 0:
-        for r, w in [(650, 14), (450, 12), (250, 12), (90, 10)]:
-            draw.ellipse([cx - r, cy - r, cx + r, cy + r], outline="black", width=w)
-    elif shape_choice == 1:
-        pts = [(cx, cy - 620), (cx + 620, cy), (cx, cy + 620), (cx - 620, cy)]
-        draw.polygon(pts, outline="black", width=14)
-        draw.ellipse([cx - 280, cy - 280, cx + 280, cy + 280], outline="black", width=12)
-    elif shape_choice == 2:
-        cols, rows = 2, 3
-        cell_w = (right - left - 160) // cols
-        cell_h = (bottom - top - 240) // rows
-        start_x = left + 80
-        start_y = top + 120
-        for r in range(rows):
-            for c in range(cols):
-                x0 = start_x + c * cell_w + 20
-                y0 = start_y + r * cell_h + 20
-                x1 = start_x + (c + 1) * cell_w - 20
-                y1 = start_y + (r + 1) * cell_h - 20
-                draw.rectangle([x0, y0, x1, y1], outline="black", width=10)
-    else:
-        r_main = 680
-        draw.ellipse([cx - r_main, cy - r_main, cx + r_main, cy + r_main], outline="black", width=14)
-        draw.line([(cx - r_main, cy), (cx + r_main, cy)], fill="black", width=10)
-        draw.line([(cx, cy - r_main), (cx, cy + r_main)], fill="black", width=10)
-
-    font = ImageFont.load_default()
-    draw.text((left + 60, bottom - 90), f"{label_text} - Page {page_number}", fill="black", font=font)
+    d = ImageDraw.Draw(img)
+    m=220; L,T,R,B=m,m,PAGE_WIDTH-m,PAGE_HEIGHT-m
+    d.rounded_rectangle([L,T,R,B],radius=55,outline="black",width=14)
+    d.text((L+60,T+55),theme.upper()+"  •  COLORING FUN",fill="black",font=ImageFont.load_default())
+    x,y=PAGE_WIDTH//2,PAGE_HEIGHT//2+40
+    def e(box,w=20): d.ellipse(box,outline="black",width=w,fill="white")
+    def ln(points,w=18): d.line(points,fill="black",width=w,joint="curve")
+    def tri(points): d.polygon(points,outline="black",fill="white")
+    scene=rng.randrange(3)
+    if theme=="Space Adventures":
+        if scene==0:
+            d.rounded_rectangle([x-170,y-330,x+170,y+340],radius=150,outline="black",width=20,fill="white")
+            tri([(x-170,y-240),(x,y-650),(x+170,y-240)])
+            tri([(x-160,y+140),(x-360,y+390),(x-155,y+330)])
+            tri([(x+160,y+140),(x+360,y+390),(x+155,y+330)])
+            e([x-80,y-120,x+80,y+40],14)
+            ln([(x-90,y+350),(x-50,y+500),(x,y+410),(x+50,y+500),(x+90,y+350)],14)
+        elif scene==1:
+            e([x-340,y-340,x+340,y+340],22); d.arc([x-600,y-170,x+600,y+170],0,360,fill="black",width=20)
+            for _ in range(8):
+                sx=rng.randint(L+150,R-150); sy=rng.randint(T+250,B-250); e([sx-40,sy-40,sx+40,sy+40],8)
+        else:
+            e([x-250,y-250,x+250,y+250],20)
+            for dx in [-100,100]: e([x+dx-35,y-80,x+dx+35,y-10],10)
+            d.arc([x-100,y-30,x+100,y+150],0,180,fill="black",width=12)
+    elif theme=="Ocean Friends":
+        if scene==0:
+            e([x-420,y-240,x+340,y+240],22); tri([(x-410,y),(x-650,y-190),(x-650,y+190)])
+            e([x+180,y-100,x+240,y-40],10); d.arc([x+30,y-20,x+230,y+110],0,90,fill="black",width=12)
+            for _ in range(7):
+                sx=rng.randint(L+180,R-180); sy=rng.randint(T+220,B-250); e([sx-32,sy-32,sx+32,sy+32],8)
+        elif scene==1:
+            e([x-280,y-230,x+280,y+230],20)
+            for dx,dy in [(-340,-220),(340,-220),(-340,220),(340,220)]: e([x+dx-110,y+dy-65,x+dx+110,y+dy+65],14)
+            e([x-100,y-100,x-35,y-35],10); e([x+35,y-100,x+100,y-35],10)
+        else:
+            for dx in [-220,0,220]:
+                ln([(x+dx,y+420),(x+dx-55,y+80),(x+dx+65,y-150)],14)
+                e([x+dx-120,y-200,x+dx+30,y-20],10)
+    elif theme=="Dino World":
+        e([x-340,y-120,x+220,y+280],22); e([x+100,y-380,x+420,y-60],20)
+        tri([(x-300,y-70),(x-650,y-300),(x-480,y+130)])
+        for xx in [x-170,x+70]: d.rounded_rectangle([xx,y+210,xx+100,y+500],radius=28,outline="black",width=18,fill="white")
+        for i in range(5):
+            xx=x-220+i*110; tri([(xx,y-110),(xx+50,y-260),(xx+105,y-110)])
+        e([x+300,y-260,x+350,y-210],10)
+    elif theme=="Magical Forest":
+        if scene==0:
+            d.rectangle([x-80,y+10,x+80,y+500],outline="black",width=18,fill="white")
+            for xx,yy,r in [(x,y-300,270),(x-220,y-80,190),(x+220,y-80,190)]: e([xx-r,yy-r,xx+r,yy+r],18)
+        elif scene==1:
+            tri([(x,y-430),(x-280,y+240),(x+280,y+240)])
+            d.arc([x-220,y+50,x+220,y+560],180,360,fill="black",width=18)
+            e([x-55,y+180,x+55,y+290],12)
+        else:
+            e([x-260,y-200,x+260,y+320],20)
+            e([x-190,y-390,x-10,y-160],18); e([x+10,y-390,x+190,y-160],18)
+            e([x-145,y-70,x-75,y],10); e([x+75,y-70,x+145,y],10)
+            tri([(x,y+20),(x-60,y+100),(x+60,y+100)])
+    elif theme=="Vehicles & Wheels":
+        if scene==0:
+            d.rounded_rectangle([x-500,y-150,x+500,y+210],radius=85,outline="black",width=20,fill="white")
+            tri([(x-300,y-150),(x-120,y-350),(x+230,y-350),(x+390,y-150)])
+            for xx in [x-300,x+300]: e([xx-105,y+100,xx+105,y+310],20)
+            ln([(x-100,y-310),(x-100,y-160),(x+150,y-160),(x+150,y-310)],12)
+        elif scene==1:
+            tri([(x,y-500),(x-120,y+180),(x-470,y+360),(x-410,y+430),(x,y+300),(x+410,y+430),(x+470,y+360),(x+120,y+180)])
+            ln([(x,y-480),(x,y+280)],14); e([x-65,y-60,x+65,y+70],10)
+        else:
+            for i in range(3):
+                xx=x-390+i*300; d.rectangle([xx,y-250,xx+260,y+170],outline="black",width=18,fill="white")
+                e([xx+25,y+100,xx+105,y+180],10); e([xx+155,y+100,xx+235,y+180],10)
+    elif theme=="Sweet Treats":
+        if scene==0:
+            tri([(x-270,y-50),(x+270,y-50),(x,y+500)])
+            for xx,yy,r in [(x,y-270,220),(x-160,y-130,160),(x+160,y-130,160)]: e([xx-r,yy-r,xx+r,yy+r],18)
+        elif scene==1:
+            d.polygon([(x-300,y-160),(x+300,y-160),(x+220,y+360),(x-220,y+360)],outline="black",fill="white")
+            for xx in [x-170,x,x+170]: e([xx-100,y-390,xx+100,y-140],14)
+        else:
+            e([x-300,y-230,x+300,y+360],20); d.arc([x-350,y-460,x+350,y+180],180,360,fill="black",width=20)
+            for _ in range(12):
+                xx=rng.randint(x-200,x+200); yy=rng.randint(y-150,y+260); e([xx-18,yy-18,xx+18,yy+18],8)
+    else:  # Jungle Safari
+        if scene==0:
+            e([x-330,y-120,x+330,y+350],20)
+            d.rounded_rectangle([x-150,y-520,x+150,y+30],radius=60,outline="black",width=18,fill="white")
+            e([x-230,y-650,x+230,y-300],20)
+            for xx,yy in [(x-120,y-500),(x+120,y-400),(x-210,y+30),(x+210,y+180)]: e([xx-40,yy-40,xx+40,yy+40],12)
+            ln([(x-180,y+300),(x-220,y+520)],16); ln([(x+180,y+300),(x+220,y+520)],16)
+        elif scene==1:
+            e([x-320,y-320,x+320,y+320],22)
+            for dx in [-130,130]: e([x+dx-60,y-100,x+dx+60,y+20],12)
+            e([x-70,y-5,x+70,y+130],12)
+            for dx,dy in [(-390,-250),(390,-250),(-390,250),(390,250)]: e([x+dx-95,y+dy-95,x+dx+95,y+dy+95],14)
+        else:
+            e([x-330,y-230,x+330,y+300],20)
+            e([x-230,y-400,x-20,y-160],16); e([x+20,y-400,x+230,y-160],16)
+            d.arc([x-100,y-50,x+350,y+420],270,90,fill="black",width=24)
+            e([x-160,y-80,x-90,y-10],10); e([x+90,y-80,x+160,y-10],10)
+    for _ in range(6):
+        sx=rng.randint(L+110,R-110); sy=rng.choice([rng.randint(T+170,T+380),rng.randint(B-430,B-160)])
+        rr=rng.randint(25,45); e([sx-rr,sy-rr,sx+rr,sy+rr],7)
+    d.text((L+60,B-100),f"PAGE {page_number:02d}  •  {theme}",fill="black",font=ImageFont.load_default())
     return img
+
+
+def draw_cover_wrap(concept: dict, page_count: int, out_dir: str):
+    """Generate a full-wrap paperback cover using KDP's B&W white-paper spine formula."""
+    dpi=300; bleed=.125; trim_w=8.5; trim_h=11.0
+    spine=page_count*.002252
+    total_w=2*bleed+2*trim_w+spine; total_h=trim_h+2*bleed
+    W,H=round(total_w*dpi),round(total_h*dpi)
+    canvas=Image.new("RGB",(W,H),(255,239,204)); d=ImageDraw.Draw(canvas)
+    back=round(bleed*dpi); spine_x=round((bleed+trim_w)*dpi); front=round((bleed+trim_w+spine)*dpi)
+    d.rectangle([back,0,spine_x,H],fill=(255,247,226))
+    colors=[(114,198,222),(255,190,105),(183,216,145),(220,177,226),(255,210,130)]
+    color=colors[concept["seed"]%len(colors)]
+    d.rectangle([front,0,W,H],fill=color)
+    try:
+        big=ImageFont.truetype("/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf",145)
+        med=ImageFont.truetype("/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf",58)
+        small=ImageFont.truetype("/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf",44)
+    except OSError:
+        big=med=small=ImageFont.load_default()
+    # Front cover title, subtitle and colorful decorative circles.
+    fw=W-front
+    for i in range(20):
+        xx=front+120+((concept["seed"]*(i+3)*7919)%(max(1,fw-240)))
+        yy=120+((concept["seed"]*(i+7)*3571)%(H-240))
+        rr=28+(i%4)*12; d.ellipse([xx-rr,yy-rr,xx+rr,yy+rr],outline="white",width=8)
+    title=concept["title"]; lines=[]; current=""
+    for word in title.split():
+        test=(current+" "+word).strip()
+        if d.textbbox((0,0),test,font=big)[2] < fw-260: current=test
+        else:
+            if current: lines.append(current)
+            current=word
+    if current: lines.append(current)
+    yy=int(H*.23)
+    for line in lines:
+        box=d.textbbox((0,0),line,font=big); tw=box[2]-box[0]
+        d.text((front+(fw-tw)//2,yy),line,font=big,fill=(35,55,75)); yy+=box[3]-box[1]+30
+    sub="24 FUN AND EASY PAGES  •  AGES 4–8"
+    box=d.textbbox((0,0),sub,font=med)
+    d.text((front+(fw-(box[2]-box[0]))//2,yy+55),sub,font=med,fill=(35,55,75))
+    badge="COLOR • CREATE • SMILE"; box=d.textbbox((0,0),badge,font=small); bw=box[2]-box[0]
+    d.rounded_rectangle([front+(fw-bw)//2-45,int(H*.80),front+(fw+bw)//2+45,int(H*.80)+100],radius=40,fill="white",outline=(35,55,75),width=7)
+    d.text((front+(fw-bw)//2,int(H*.80)+23),badge,font=small,fill=(35,55,75))
+    # Back cover text and reserved barcode zone.
+    body=ImageFont.truetype("/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf",48) if os.path.isfile("/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf") else med
+    paragraphs=["A playful coloring adventure for curious little artists!","Inside are 24 original, single-sided activity pages with bold outlines and friendly theme-inspired scenes.","Grab your crayons, pencils, and imagination!"]
+    yy=int(H*.22); maxw=round(trim_w*dpi)-300
+    for para in paragraphs:
+        line=""
+        for word in para.split():
+            test=(line+" "+word).strip()
+            if d.textbbox((0,0),test,font=body)[2] < maxw: line=test
+            else:
+                d.text((back+150,yy),line,font=body,fill=(55,65,75)); yy+=72; line=word
+        if line: d.text((back+150,yy),line,font=body,fill=(55,65,75)); yy+=120
+    bx=back+round(trim_w*dpi)-round(2.25*dpi); by=H-round(1.45*dpi)
+    d.rectangle([bx,by,bx+round(2*dpi),by+round(1.2*dpi)],fill="white")
+    os.makedirs(out_dir,exist_ok=True)
+    preview=os.path.join(out_dir,f"cover_front_{concept['date']}.png")
+    wrap=os.path.join(out_dir,f"cover_wrap_{concept['date']}.pdf")
+    canvas.crop((front,0,W,H)).save(preview,dpi=(dpi,dpi))
+    canvas.save(wrap,"PDF",resolution=dpi)
+    return preview,wrap,{"page_count":page_count,"trim_size":"8.5 x 11 in","paper":"white","spine_in":round(spine,5),"cover_size_in":[round(total_w,5),round(total_h,5)],"bleed_in":bleed}
+
 
 
 def main():
@@ -286,13 +416,14 @@ def main():
             art_page = prepare_asset_page(chosen_path)
             selected_sources.append(chosen_path)
         else:
-            art_page = draw_fallback_page(page_num, concept["date"], rng)
+            art_page = draw_fallback_page(page_num, concept["date"], rng, concept["theme"])
             selected_sources.append("fallback_geometric")
 
         pages.append(art_page)
         pages.append(blank_page.copy())
 
     concept["selected_pages"] = selected_sources
+    concept["illustration_style"] = "Original programmatic theme-specific vector line art"
     concept["assets_found"] = len(available_images)
     concept["assets_source_folder"] = source_folder
 
@@ -307,12 +438,18 @@ def main():
         append_images=pages[1:],
     )
 
+    cover_preview, cover_pdf, cover_specs = draw_cover_wrap(concept, len(pages), "output")
+    concept["cover_preview"] = cover_preview
+    concept["cover_pdf"] = cover_pdf
+    concept["cover_specs"] = cover_specs
+    concept["kdp_listing"] = {"title": concept["title"], "subtitle": concept["subtitle"], "description": concept["description"], "keywords": concept["keywords"], "categories_suggestion": ["Juvenile Nonfiction / Activity Books", "Juvenile Nonfiction / Games & Activities / Coloring Books"], "ai_generated_content_disclosure": "Programmatic vector drawings; reassess if AI-generated text or artwork is added."}
+
     with open(meta_path, "w", encoding="utf-8") as f:
         json.dump(concept, f, indent=2, ensure_ascii=False)
 
     print(
         f"Generato: {pdf_path} | Tema: {concept['theme']} | "
-        f"Cartella immagini: {source_folder} ({len(available_images)} file)"
+        f"Cartella immagini: {source_folder} ({len(available_images)} file) | Cover: {cover_pdf}"
     )
 
 
