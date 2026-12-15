@@ -20,10 +20,19 @@ class ColoringBookTests(unittest.TestCase):
         self.assertEqual(len(first["prompts"]), NUM_PAGES)
         self.assertEqual(len(first["keywords"]), 7)
 
-    def test_fallback_page_has_print_dimensions(self):
-        page = draw_fallback_page(1, "2026-12-15", random.Random(1))
-        self.assertEqual(page.size, (PAGE_WIDTH, PAGE_HEIGHT))
-        self.assertEqual(page.mode, "RGB")
+    def test_theme_illustration_has_print_dimensions(self):
+        for theme, _ in [
+            ("Space Adventures", "space"),
+            ("Ocean Friends", "ocean"),
+            ("Dino World", "dino"),
+            ("Magical Forest", "forest"),
+            ("Vehicles & Wheels", "vehicles"),
+            ("Sweet Treats", "sweets"),
+            ("Jungle Safari", "safari"),
+        ]:
+            page = draw_fallback_page(1, "2026-12-15", random.Random(1), theme)
+            self.assertEqual(page.size, (PAGE_WIDTH, PAGE_HEIGHT))
+            self.assertEqual(page.mode, "RGB")
 
 
 if __name__ == "__main__":
