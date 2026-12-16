@@ -423,9 +423,34 @@ def main():
         pages.append(blank_page.copy())
 
     concept["selected_pages"] = selected_sources
-    concept["illustration_style"] = "Original programmatic theme-specific vector line art"
+    unique_artwork_count = len({p for p in selected_sources if p != "fallback_geometric"})
+    fallback_page_count = sum(1 for p in selected_sources if p == "fallback_geometric")
+    artwork_gate_passed = len(available_images) >= NUM_PAGES and unique_artwork_count >= NUM_PAGES
+    concept["illustration_style"] = (
+        "Merchant-supplied original or properly licensed artwork"
+        if artwork_gate_passed
+        else "Programmatic fallback artwork — draft quality only"
+    )
     concept["assets_found"] = len(available_images)
+    concept["unique_artwork_count"] = unique_artwork_count
+    concept["fallback_page_count"] = fallback_page_count
     concept["assets_source_folder"] = source_folder
+    concept["automated_artwork_gate_passed"] = artwork_gate_passed
+    concept["kdp_ready"] = False
+    concept["production_status"] = (
+        "ARTWORK_GATE_PASSED_MANUAL_QA_REQUIRED"
+        if artwork_gate_passed
+        else "DRAFT_NOT_KDP_READY"
+    )
+    concept["quality_warnings"] = (
+        []
+        if artwork_gate_passed
+        else [
+            f"Need {NUM_PAGES} distinct theme-specific artwork files; found {unique_artwork_count}.",
+            "Fallback or repeated artwork must not be treated as a commercial-ready interior.",
+            "Human page-by-page inspection and current KDP cover-template verification are still required.",
+        ]
+    )
 
     pdf_path = os.path.join("output", f"coloring_book_{today.isoformat()}.pdf")
     meta_path = os.path.join("output", f"metadata_{today.isoformat()}.json")
