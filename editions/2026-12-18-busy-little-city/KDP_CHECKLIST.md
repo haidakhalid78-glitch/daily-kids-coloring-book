@@ -1,0 +1,12 @@
+# KDP Checklist — 2026-12-18
+- [x] Theme distinct from dinosaurs, ocean life and woodland animals in the catalogue.
+- [x] 24 scene concepts; 48-page interior (24 art pages + 24 blank reverse pages).
+- [x] 8.5 × 11 in vector PDF; black outlines, white background and inset frame.
+- [x] Full-wrap cover drafted for 48-page white-paper book, 0.125 in bleed, estimated 0.1081 in spine.
+- [x] English listing, seven keyword phrases and category suggestions.
+- [ ] Inspect every page at print size for clarity, variety and clipping.
+- [ ] Validate cover dimensions with current KDP calculator for selected marketplace/paper.
+- [ ] Run KDP Print Previewer and resolve warnings.
+- [ ] Verify barcode zone, spine and metadata.
+- [ ] Disclose AI-generated images accurately.
+- [ ] User approval before publication; no upload, price or publication performed.
