@@ -30,7 +30,7 @@ Budget rule: 0 DH. No paid subscriptions, purchases, ads, or publishing fees ini
 - Pre-publication checks: [KDP_PUBLISHING_CHECKLIST.md](./KDP_PUBLISHING_CHECKLIST.md)
 
 
-| 004 | 2026-12-18 | Community helpers & city vehicles | Busy Little City Coloring Book | 48-page draft PDFs generated locally; print QA and KDP template validation pending | Not published |
+| 004 | 2026-12-18 | Community helpers & city vehicles | Busy Little City Coloring Book | 48-page draft PDFs generated locally; visual QA failed (repetitive generic scenes), redesign required | Not published |
 
 ## Book 004 — Busy Little City (2026-12-18)
 - 24 scenes focused on community helpers, city services and everyday vehicles; distinct from the existing dinosaur, ocean and woodland themes.
@@ -38,7 +38,7 @@ Budget rule: 0 DH. No paid subscriptions, purchases, ads, or publishing fees ini
 - Full-wrap cover draft sized provisionally for 48-page white-paper stock; confirm with the current KDP calculator.
 - English listing and publication checklist prepared.
 - Binary PDFs are available in the production session only; not committed to GitHub. The edition notes and metadata are committed.
-- Status: draft only. Full print-size inspection and KDP Print Previewer validation remain outstanding.
+- Status: NOT READY. Contact-sheet review found repeated generic person/vehicle templates; illustration quality gate failed. Redesign is required before commercial use. Cover template and KDP Print Previewer also remain unvalidated.
 - [Edition notes](./editions/2026-12-18-busy-little-city/README.md) · [Listing](./editions/2026-12-18-busy-little-city/AMAZON_KDP_LISTING.md) · [Checklist](./editions/2026-12-18-busy-little-city/KDP_CHECKLIST.md)
 
 ## Quality gate
