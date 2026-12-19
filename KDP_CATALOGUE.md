@@ -45,3 +45,15 @@ Budget rule: 0 DH. No paid subscriptions, purchases, ads, or publishing fees ini
 A book may be marked ready for KDP review only after every illustration is distinct, large, complete and visually inspected; the interior page count and margins are verified; cover dimensions match the current KDP template; metadata matches the files; AI content is disclosed accurately; and KDP Print Previewer has been checked.
 
 Never label a book published, approved, profitable, or guaranteed to sell without confirmation from Amazon KDP. Never start a paid service or spend money.
+
+
+| 005 | 2026-12-19 | Friendly robot workshop & simple machines | Little Robots Coloring Book | Four-scene proof generated; artwork scale/coverage QA failed; incomplete | Not published |
+
+## Book 005 — Little Robots (2026-12-19)
+- Theme checked against the existing catalogue: distinct from dinosaurs, ocean life, woodland animals, and community helpers/city vehicles.
+- Four AI-generated robot-workshop scene panels were cropped into individual 8.5 × 11 in, 300 DPI PNG proofs, with a four-art-page/eight-page PDF proof.
+- Contact-sheet review found the illustrations too small within the page; the art does not fill the printable area adequately. Only four scenes exist, below the 24-page paperback minimum.
+- A front-cover concept and English listing draft were prepared locally. No final full-wrap cover can be calculated until the interior is complete and the paper/page-count settings are known.
+- Binary files are not committed in this update; local proof ZIP is available from the production session.
+- Status: NOT READY. Regenerate at least 20 more unique scenes and improve illustration scale before KDP validation.
+- [Edition notes](./editions/2026-12-19-little-robots/README.md) · [Listing](./editions/2026-12-19-little-robots/AMAZON_KDP_LISTING.md) · [Checklist](./editions/2026-12-19-little-robots/KDP_CHECKLIST.md)
