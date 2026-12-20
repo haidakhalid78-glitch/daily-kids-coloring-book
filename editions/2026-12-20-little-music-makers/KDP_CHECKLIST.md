@@ -1,0 +1,12 @@
+# KDP Checklist — 2026-12-20
+- [x] Catalogue and recent commit history checked; theme differs from all six recorded themes.
+- [x] 16 distinct music/instrument scene crops prepared from an AI-generated 4×4 contact sheet.
+- [x] Draft interior PDF generated: 32 pages, 8.5 × 11 in; each illustration followed by a blank reverse.
+- [x] English listing, seven keyword phrases, category suggestions and AI disclosure note prepared.
+- [x] Front-cover concept PDF generated.
+- [ ] Print-quality illustration resolution is NOT verified: each source panel is approximately 246 × 246 px before upscaling; this is below a robust print-art source size.
+- [ ] Full-wrap cover not generated; exact page count/paper template validation remains required.
+- [ ] Inspect every page in KDP Print Previewer and validate margins/bleed.
+- [ ] Regenerate illustrations at higher native resolution before publication.
+- [ ] Confirm exact categories and AI disclosure in KDP.
+- [ ] No KDP upload, publication, price setting or purchase performed.
