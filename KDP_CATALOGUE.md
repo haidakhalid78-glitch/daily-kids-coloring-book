@@ -57,3 +57,15 @@ Never label a book published, approved, profitable, or guaranteed to sell withou
 - Binary files are not committed in this update; local proof ZIP is available from the production session.
 - Status: NOT READY. Regenerate at least 20 more unique scenes and improve illustration scale before KDP validation.
 - [Edition notes](./editions/2026-12-19-little-robots/README.md) · [Listing](./editions/2026-12-19-little-robots/AMAZON_KDP_LISTING.md) · [Checklist](./editions/2026-12-19-little-robots/KDP_CHECKLIST.md)
+
+
+| 006 | 2026-12-20 | Musical instruments & young musicians | Little Music Makers Coloring Book | 32-page draft proof generated; low-resolution source art fails print-quality gate; front-cover concept only | Not published |
+
+## Book 006 — Little Music Makers (2026-12-20)
+- Theme checked against the catalogue and recent commit history; distinct from dinosaurs, ocean life, woodland animals, community helpers/city vehicles, and friendly robots.
+- Sixteen music-themed scenes prepared from an AI-generated contact sheet: piano, guitar, drums, cello, trumpet, harp, xylophone, accordion, flute, saxophone, home guitar, percussion, violin, bagpipes, young conductor, and musical ballerina box.
+- 32-page 8.5 × 11 in proof PDF: 16 art pages with blank reverse sides.
+- Source art panels are approximately 246 × 246 px before upscaling. This is inadequate for a high-confidence print-quality pass; the book is NOT READY.
+- A front-cover concept PDF and English listing draft are included locally. A full-wrap cover is not generated because final print specifications are not validated.
+- Binary assets are not committed in this update; the local ZIP contains the proof pages, PDF, cover concept, listing, checklist and contact sheet.
+- [Edition notes](./editions/2026-12-20-little-music-makers/README.md) · [Listing](./editions/2026-12-20-little-music-makers/AMAZON_KDP_LISTING.md) · [Checklist](./editions/2026-12-20-little-music-makers/KDP_CHECKLIST.md)
