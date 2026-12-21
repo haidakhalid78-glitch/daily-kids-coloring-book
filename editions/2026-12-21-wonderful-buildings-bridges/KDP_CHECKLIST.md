@@ -1,0 +1,12 @@
+# KDP Publication Checklist — 2026-12-21
+- [x] Theme checked against repository catalogue and recent history; architecture is distinct from prior themes.
+- [x] 12 original vector scene compositions.
+- [x] 24-page interior: 12 coloring pages and 12 intentionally blank reverse sides.
+- [x] 8.5 × 11 in trim; vector line art, white background, 34 pt inset frame.
+- [x] Full-wrap cover draft sized for 24 pages, white paper, 0.125 in bleed and provisional calculated spine.
+- [x] English listing with title, subtitle, description, seven keyword phrases and suggested categories.
+- [x] All-page contact sheet rendered.
+- [ ] Human visual review for drawing quality and child suitability.
+- [ ] Confirm current KDP cover calculator settings, barcode zone and spine.
+- [ ] KDP Print Previewer validation not performed.
+- [ ] No price, publication, purchases or advertising.
