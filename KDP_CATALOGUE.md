@@ -69,3 +69,15 @@ Never label a book published, approved, profitable, or guaranteed to sell withou
 - A front-cover concept PDF and English listing draft are included locally. A full-wrap cover is not generated because final print specifications are not validated.
 - Binary assets are not committed in this update; the local ZIP contains the proof pages, PDF, cover concept, listing, checklist and contact sheet.
 - [Edition notes](./editions/2026-12-20-little-music-makers/README.md) · [Listing](./editions/2026-12-20-little-music-makers/AMAZON_KDP_LISTING.md) · [Checklist](./editions/2026-12-20-little-music-makers/KDP_CHECKLIST.md)
+
+
+| 007 | 2026-12-21 | Architecture, buildings & bridges | Wonderful Buildings & Bridges Coloring Book | 24-page vector draft and full-wrap cover draft generated; visual and KDP preflight still pending | Not published |
+
+## Book 007 — Wonderful Buildings & Bridges (2026-12-21)
+- Theme checked against the catalogue and recent commit history; distinct from dinosaurs, ocean life, woodland animals, community helpers/city vehicles, friendly robot workshop, and musical instruments.
+- Twelve original vector scenes: castle, lighthouse, stone arch bridge, windmill, canal houses, pyramid, suspension bridge, pagoda, observation tower, greenhouse, train station and sports arena.
+- 24-page 8.5 × 11 in interior: 12 illustration pages with blank reverse sides. Vector outlines and inset frame; all 24 pages rendered to a contact sheet.
+- Full-wrap cover draft sized provisionally for 24-page white-paper stock with 0.125 in bleed. Confirm against current KDP calculator and barcode-safe area.
+- English listing and checklist prepared. Binary PDFs and contact sheet are in the local production package, not committed to GitHub.
+- Status: DRAFT / NOT READY FOR KDP. Automated geometry and pagination checks passed; human visual review and KDP Print Previewer remain outstanding.
+- [Listing](./editions/2026-12-21-wonderful-buildings-bridges/AMAZON_KDP_LISTING.md) · [Checklist](./editions/2026-12-21-wonderful-buildings-bridges/KDP_CHECKLIST.md)
