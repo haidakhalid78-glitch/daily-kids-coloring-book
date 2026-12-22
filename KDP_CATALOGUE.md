@@ -71,7 +71,8 @@ Never label a book published, approved, profitable, or guaranteed to sell withou
 - [Edition notes](./editions/2026-12-20-little-music-makers/README.md) · [Listing](./editions/2026-12-20-little-music-makers/AMAZON_KDP_LISTING.md) · [Checklist](./editions/2026-12-20-little-music-makers/KDP_CHECKLIST.md)
 
 
-| 007 | 2026-12-21 | Architecture, buildings & bridges | Wonderful Buildings & Bridges Coloring Book | 24-page vector draft and full-wrap cover draft generated; visual and KDP preflight still pending | Not published |
+| 007 | 2026-12-21 | Architecture, buildings & bridges | Wonderful Buildings & Bridges Coloring Book | 24-page vector draft; preflight pending | Not published |
+| 008 | 2026-12-22 | Weather, skies & four seasons | Weather Wonders Coloring Book for Kids | 24-page vector draft and wrap-cover draft generated; visual quality gate failed; KDP preflight pending | Not published |
 
 ## Book 007 — Wonderful Buildings & Bridges (2026-12-21)
 - Theme checked against the catalogue and recent commit history; distinct from dinosaurs, ocean life, woodland animals, community helpers/city vehicles, friendly robot workshop, and musical instruments.
@@ -81,3 +82,13 @@ Never label a book published, approved, profitable, or guaranteed to sell withou
 - English listing and checklist prepared. Binary PDFs and contact sheet are in the local production package, not committed to GitHub.
 - Status: DRAFT / NOT READY FOR KDP. Automated geometry and pagination checks passed; human visual review and KDP Print Previewer remain outstanding.
 - [Listing](./editions/2026-12-21-wonderful-buildings-bridges/AMAZON_KDP_LISTING.md) · [Checklist](./editions/2026-12-21-wonderful-buildings-bridges/KDP_CHECKLIST.md)
+
+
+## Book 008 — Weather Wonders (2026-12-22)
+- Theme selected after reviewing the catalogue and recent commit history; weather and seasons are distinct from all previously listed themes.
+- Twelve original programmatic vector scenes: sunny park, cloud shapes, rainstorm, rainbow, snowy mountains, autumn wind, spring shower, summer breeze, water cycle, snowman, weather station and four-seasons tree.
+- Interior PDF: 24 pages at 8.5 × 11 in, comprising 12 illustrated pages and 12 blank reverse pages.
+- A full-wrap cover draft was generated for a 24-page white-paper assumption; spine and dimensions remain provisional pending current KDP calculator validation.
+- English listing and checklist prepared. Binary PDFs and contact sheet are in the local production package, not committed to GitHub.
+- Status: DRAFT / NOT READY. Contact-sheet review shows the vector scenes are sparse and need richer, more polished compositions. KDP Print Previewer and cover-template validation were not performed.
+- [Edition notes](./editions/2026-12-22-weather-wonders/README.md) · [Listing](./editions/2026-12-22-weather-wonders/AMAZON_KDP_LISTING.md) · [Checklist](./editions/2026-12-22-weather-wonders/KDP_CHECKLIST.md)
