@@ -1,0 +1,15 @@
+# KDP Publication Checklist — 2026-12-22
+- [x] Catalogue and recent commit history reviewed before theme selection.
+- [x] Weather theme distinct from all recorded editions.
+- [x] 12 original vector scene pages created.
+- [x] Interior has 24 pages: 12 illustrations plus 12 blank reverse sides.
+- [x] 8.5 × 11 in trim; white backgrounds and black vector strokes.
+- [x] Contact sheet rendered for all 24 pages.
+- [x] English listing: title, subtitle, description, seven keyword phrases and categories.
+- [x] Full-wrap cover draft created for 24-page white-paper assumption with bleed and provisional spine.
+- [ ] Enrich all 12 scenes; current visual QA found artwork too sparse for commercial approval.
+- [ ] Human visual review after artwork revision.
+- [ ] Confirm cover dimensions, barcode area and spine using current KDP calculator and selected paper.
+- [ ] KDP Print Previewer validation not performed.
+- [ ] Confirm AI disclosure for actual uploaded content.
+- [ ] No price, publication, purchase or advertising.
