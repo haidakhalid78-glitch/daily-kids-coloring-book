@@ -92,3 +92,14 @@ Never label a book published, approved, profitable, or guaranteed to sell withou
 - English listing and checklist prepared. Binary PDFs and contact sheet are in the local production package, not committed to GitHub.
 - Status: DRAFT / NOT READY. Contact-sheet review shows the vector scenes are sparse and need richer, more polished compositions. KDP Print Previewer and cover-template validation were not performed.
 - [Edition notes](./editions/2026-12-22-weather-wonders/README.md) · [Listing](./editions/2026-12-22-weather-wonders/AMAZON_KDP_LISTING.md) · [Checklist](./editions/2026-12-22-weather-wonders/KDP_CHECKLIST.md)
+
+| 009 | 2026-12-23 | Farm animals & country life | Farmyard Friends Coloring Book for Kids | 24-page vector draft and cover draft generated; human visual QA and KDP preflight pending | Not published |
+
+## Book 009 — Farmyard Friends (2026-12-23)
+- Theme selected after reviewing the catalogue and recent commit history; distinct from all previous listed themes.
+- Twelve original programmatic vector scenes: cow, goat, sheep, rooster, hen and chicks, horse, pig, pond ducks, honey bees, tractor, vegetable garden and farmhouse.
+- 24-page 8.5 × 11 in interior: 12 illustrated pages with blank reverse sides. Page dimensions, count and blank pages checked programmatically; all pages rendered to a contact sheet.
+- Full-wrap cover draft sized provisionally for 24-page black-ink white-paper assumption with 0.125 in bleed. Confirm with current KDP Cover Calculator and barcode-safe area.
+- English listing and checklist prepared. Binary PDFs and contact sheet are in the local production package, not committed to GitHub.
+- Status: DRAFT / NOT READY. Human illustration-quality review and KDP Print Previewer remain outstanding.
+- [Edition notes](./editions/2026-12-23-farmyard-friends/README.md)
