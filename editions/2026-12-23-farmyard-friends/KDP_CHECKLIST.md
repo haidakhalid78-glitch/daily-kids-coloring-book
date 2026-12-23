@@ -1,0 +1,14 @@
+# KDP Checklist — 2026-12-23
+- [x] Catalogue and recent commit history reviewed; farmyard theme is distinct.
+- [x] 12 original vector scene compositions.
+- [x] 24-page interior: 12 art pages and 12 blank reverse pages.
+- [x] 8.5 × 11 in, no interior bleed; 0.375 in safe frame.
+- [x] Page count, dimensions and blank reverse pages programmatically checked.
+- [x] Contact sheet generated for all pages.
+- [x] English listing with title, subtitle, description, seven keyword phrases and categories.
+- [x] Full-wrap cover draft for 24-page black-ink white-paper assumption, 0.125 in bleed.
+- [ ] Human review of anatomy, illustration richness and commercial quality.
+- [ ] Confirm cover dimensions and barcode-safe area with current KDP calculator and selected print settings.
+- [ ] KDP Print Previewer not run.
+- [ ] AI-assisted listing disclosure to be answered accurately in KDP.
+- [ ] No price, publication, purchase or advertising.
