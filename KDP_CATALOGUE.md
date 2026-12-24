@@ -103,3 +103,15 @@ Never label a book published, approved, profitable, or guaranteed to sell withou
 - English listing and checklist prepared. Binary PDFs and contact sheet are in the local production package, not committed to GitHub.
 - Status: DRAFT / NOT READY. Human illustration-quality review and KDP Print Previewer remain outstanding.
 - [Edition notes](./editions/2026-12-23-farmyard-friends/README.md)
+
+
+| 010 | 2026-12-24 | Space exploration, planets & astronomy | Space Explorers Coloring Book for Kids | 24-page vector draft and full-wrap cover draft generated; visual quality review and KDP preflight pending | Not published |
+
+## Book 010 — Space Explorers (2026-12-24)
+- Theme selected after reviewing the catalogue and recent commit history; distinct from all themes listed through 2026-12-23.
+- Twelve original programmatic vector scenes: rocket launch, moon astronaut, ringed planet, lunar rover, space station, satellite, comet, galaxy, alien garden, moon base, space telescope and solar-system tour.
+- Interior PDF: 24 pages, 8.5 × 11 in, 12 illustrated pages plus 12 blank reverse pages. Page dimensions, count and blank backs checked programmatically; all pages rendered to a contact sheet.
+- Full-wrap cover draft: 17.30405 × 11.25 in, calculated for 24-page black-ink white-paper assumption with 0.125 in bleed. Exact KDP cover template/barcode placement and Print Previewer remain unverified.
+- English listing and checklist prepared. Binary PDFs and contact sheet are in the local production ZIP, not committed to GitHub.
+- Status: DRAFT / NOT READY. Programmatic checks passed; human art-direction review and KDP preflight remain outstanding.
+- [Edition notes](./editions/2026-12-24-space-explorers/README.md) · [Listing](./editions/2026-12-24-space-explorers/AMAZON_KDP_LISTING.md) · [Checklist](./editions/2026-12-24-space-explorers/KDP_CHECKLIST.md)
