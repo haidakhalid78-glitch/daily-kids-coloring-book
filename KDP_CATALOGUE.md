@@ -115,3 +115,15 @@ Never label a book published, approved, profitable, or guaranteed to sell withou
 - English listing and checklist prepared. Binary PDFs and contact sheet are in the local production ZIP, not committed to GitHub.
 - Status: DRAFT / NOT READY. Programmatic checks passed; human art-direction review and KDP preflight remain outstanding.
 - [Edition notes](./editions/2026-12-24-space-explorers/README.md) · [Listing](./editions/2026-12-24-space-explorers/AMAZON_KDP_LISTING.md) · [Checklist](./editions/2026-12-24-space-explorers/KDP_CHECKLIST.md)
+
+
+| 011 | 2026-12-25 | Children's sports & games | Sports Day! Coloring Book for Kids | 24-page vector draft; visual QA failed (sparse stick figures); not ready | Not published |
+
+## Book 011 — Sports Day! (2026-12-25)
+- Theme selected after reviewing catalogue and recent commits; distinct from all themes listed through 2026-12-24.
+- Twelve sports scenes drafted: soccer, basketball, tennis, baseball, skateboarding, swimming, cycling, gymnastics, bowling, volleyball, track and field, and medals.
+- 24-page 8.5 × 11 in interior with 12 illustrated pages and 12 blank reverse pages; page count and dimensions checked programmatically.
+- Full-wrap cover draft calculated provisionally for 24-page black-ink white-paper stock. Exact KDP template and barcode placement not checked.
+- English listing and checklist prepared. Binary files remain in the local production ZIP, not committed.
+- Status: NOT READY. Visual inspection shows sparse stick-figure artwork and insufficiently developed scenes. KDP Print Previewer not run.
+- [Edition notes](./editions/2026-12-25-sports-day/README.md) · [Listing](./editions/2026-12-25-sports-day/AMAZON_KDP_LISTING.md) · [Checklist](./editions/2026-12-25-sports-day/KDP_CHECKLIST.md)
