@@ -127,3 +127,15 @@ Never label a book published, approved, profitable, or guaranteed to sell withou
 - English listing and checklist prepared. Binary files remain in the local production ZIP, not committed.
 - Status: NOT READY. Visual inspection shows sparse stick-figure artwork and insufficiently developed scenes. KDP Print Previewer not run.
 - [Edition notes](./editions/2026-12-25-sports-day/README.md) · [Listing](./editions/2026-12-25-sports-day/AMAZON_KDP_LISTING.md) · [Checklist](./editions/2026-12-25-sports-day/KDP_CHECKLIST.md)
+
+
+| 012 | 2026-12-26 | Garden insects & tiny nature creatures | Bug Garden Coloring Book for Kids | 24-page vector draft and cover draft generated; human visual QA and KDP preflight pending | Not published |
+
+## Book 012 — Bug Garden (2026-12-26)
+- Theme selected after reviewing the catalogue and recent commit history; distinct from all themes listed through 2026-12-25.
+- Twelve programmatic vector scenes: butterfly, honeybee, ladybug, caterpillar, dragonfly, snail, ants, grasshopper, moth, praying mantis, beetle and garden bug parade.
+- 24-page 8.5 × 11 in interior: 12 illustrated pages and 12 blank reverse pages. Page count, dimensions and blank backs checked programmatically; all pages rendered to a contact sheet.
+- Full-wrap cover draft calculated provisionally for 24-page black-ink white-paper stock with 0.125 in bleed. Exact KDP template/barcode placement and Print Previewer remain unverified.
+- English listing and checklist prepared. Binary PDFs and contact sheet are in the local production ZIP, not committed to GitHub.
+- Status: DRAFT / NOT READY. Human art-direction review and KDP preflight remain outstanding.
+- [Edition notes](./editions/2026-12-26-bug-garden/README.md) · [Listing](./editions/2026-12-26-bug-garden/AMAZON_KDP_LISTING.md) · [Checklist](./editions/2026-12-26-bug-garden/KDP_CHECKLIST.md)
