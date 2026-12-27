@@ -1,0 +1,14 @@
+# KDP Checklist — 2026-12-27
+- [x] Catalogue and recent commits reviewed before theme selection.
+- [x] Food, cooking and kitchen-garden theme distinct from all 12 existing themes.
+- [x] 12 original programmatic vector scenes.
+- [x] 24 pages: 12 illustrated fronts and 12 blank backs.
+- [x] 8.5 × 11 in trim; 34 pt inset frame (~0.472 in).
+- [x] Page count, dimensions and blank backs checked programmatically.
+- [x] All 24 pages rendered to contact sheet.
+- [x] English listing with title, subtitle, description, seven keywords and suggested categories.
+- [x] Provisional wrap cover: 17.30405 × 11.25 in, 24-page B&W white-paper assumption, 0.125 in bleed.
+- [ ] Official KDP cover template/barcode-safe area not verified.
+- [ ] KDP Print Previewer not run.
+- [ ] Human art-direction review required; simple vector artwork is not certified commercially ready.
+- [ ] No price, publication, purchase or advertising.
