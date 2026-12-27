@@ -139,3 +139,15 @@ Never label a book published, approved, profitable, or guaranteed to sell withou
 - English listing and checklist prepared. Binary PDFs and contact sheet are in the local production ZIP, not committed to GitHub.
 - Status: DRAFT / NOT READY. Human art-direction review and KDP preflight remain outstanding.
 - [Edition notes](./editions/2026-12-26-bug-garden/README.md) · [Listing](./editions/2026-12-26-bug-garden/AMAZON_KDP_LISTING.md) · [Checklist](./editions/2026-12-26-bug-garden/KDP_CHECKLIST.md)
+
+
+| 013 | 2026-12-27 | Food, cooking, baking & kitchen garden | Little Chefs Coloring Book for Kids | 24-page vector draft and provisional wrap cover generated; human art review and KDP preflight pending | Not published |
+
+## Book 013 — Little Chefs (2026-12-27)
+- Theme selected after reviewing the catalogue and recent commit history; distinct from all 12 previously listed themes.
+- Twelve original programmatic vector scenes: pizza party, fruit salad, garden basket, pancake breakfast, cookie baking, picnic sandwich, smoothie, farmers market, cupcake decorating, pasta making, lemonade stand and family dinner.
+- 24-page 8.5 × 11 in interior: 12 illustrated pages plus 12 blank reverse pages. Page count, dimensions and blank backs checked programmatically; all pages rendered to a contact sheet.
+- Full-wrap cover draft calculated provisionally for 24-page black-ink white-paper assumption with 0.125 in bleed. Exact KDP template/barcode placement and Print Previewer remain unverified.
+- English listing and checklist prepared. Binary PDFs and contact sheet remain in the local production ZIP, not committed to GitHub.
+- Status: DRAFT / NOT READY. Human art-direction review and KDP preflight remain outstanding.
+- [Edition notes](./editions/2026-12-27-little-chefs/README.md) · [Listing](./editions/2026-12-27-little-chefs/AMAZON_KDP_LISTING.md) · [Checklist](./editions/2026-12-27-little-chefs/KDP_CHECKLIST.md)
