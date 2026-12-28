@@ -1,0 +1,13 @@
+# KDP Checklist — 2026-12-28
+- [x] Catalogue and recent commit history reviewed before selecting theme.
+- [x] Mythical creatures distinct from the 13 themes recorded through 2026-12-27.
+- [x] 12 original vector scene illustrations created.
+- [x] 24-page interior: 12 illustrated pages and 12 blank reverse pages.
+- [x] 8.5 × 11 in trim; frame inset 30 pt (~0.417 in).
+- [x] All 24 pages rendered to contact sheet.
+- [x] English listing with title, subtitle, description, seven keyword phrases and categories.
+- [x] Provisional wrap cover for 24-page B&W white-paper assumption: 17.30405 × 11.25 in including 0.125 in bleed.
+- [ ] Human art-direction review of every scene.
+- [ ] Exact KDP Cover Calculator template and barcode-safe zone not verified.
+- [ ] KDP Print Previewer not run.
+- [ ] No price, publication, purchase or advertising.
