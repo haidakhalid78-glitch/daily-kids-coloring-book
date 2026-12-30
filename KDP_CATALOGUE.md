@@ -32,3 +32,16 @@ Budget rule: 0 DH. No paid subscriptions, purchases, ads, or publishing fees ini
 A book may be marked ready for KDP review only after every illustration is distinct, large, complete and visually inspected; the interior page count and margins are verified; cover dimensions match the current KDP template; metadata matches the files; AI content is disclosed accurately; and KDP Print Previewer has been checked.
 
 Never label a book published, approved, profitable, or guaranteed to sell without confirmation from Amazon KDP. Never start a paid service or spend money.
+
+
+| 016 | 2026-12-30 | Theater & circus / performing arts | Theater & Circus Coloring Book for Kids | 24-page vector draft; art review and KDP preflight pending | Not published |
+
+## Book 016 — Theater & Circus (2026-12-30)
+
+- Selected after checking the live catalogue and the 10 most recent commits; distinct from the 15 recorded themes.
+- Twelve programmatic vector scenes: big top, trapeze acrobat, juggler, clown, magician, ballerina, puppet theatre, performer parade, spotlight stage, ticket booth, music band and curtain-call finale.
+- 24-page 8.5 × 11 in interior, with 12 illustrated pages and 12 blank reverse pages. Dimensions, page count and blank backs checked programmatically; all 24 pages rendered and inspected in a contact sheet.
+- Provisional full-wrap cover: 17.30405 × 11.25 in for 24-page black-and-white white-paper assumption and 0.125 in bleed. Exact KDP template and barcode safe zone not verified.
+- Listing and checklist prepared. PDF binaries and contact sheet remain local; not uploaded through the available text-only GitHub file workflow.
+- Status: DRAFT / NOT READY. Artwork is clean, original vector line art but visibly schematic and sparse; human art-direction and KDP Print Previewer remain outstanding.
+- [Edition notes](./editions/2026-12-30-theater-circus/README.md) · [Listing](./editions/2026-12-30-theater-circus/AMAZON_KDP_LISTING.md) · [Checklist](./editions/2026-12-30-theater-circus/KDP_CHECKLIST.md)
