@@ -40,3 +40,15 @@ Never label a book published, approved, profitable, or guaranteed to sell withou
 - Listing and checklist prepared. PDF binaries and contact sheet are in the local ZIP, not uploaded to GitHub.
 - Status: DRAFT / NOT READY. Vector artwork needs human art-direction review; KDP Print Previewer not run.
 - [Edition notes](./editions/2027-01-01-healthy-habits/README.md) · [Listing](./editions/2027-01-01-healthy-habits/AMAZON_KDP_LISTING.md) · [Checklist](./editions/2027-01-01-healthy-habits/KDP_CHECKLIST.md)
+
+| 019 | 2027-01-02 | School days & classroom learning | School Days Coloring Book for Kids | 24-page vector draft; art review and KDP preflight pending | Not published |
+
+## Book 019 — School Days (2027-01-02)
+
+- Theme selected after reading this catalogue and inspecting the 10 latest commits; distinct from the 18 themes currently recorded.
+- Twelve original programmatic vector scenes: classroom, art table, story time, counting blocks, science corner, classroom music, school garden, library, show-and-tell, writing desk, playground and school building.
+- Interior PDF: 24 pages at 8.5 × 11 in, 12 illustrated pages plus 12 blank reverse pages. Page count, trim dimensions and blank backs checked programmatically; all pages rendered to a contact sheet.
+- Provisional full-wrap cover: 17.30405 × 11.25 in, calculated for 24-page black-ink white-paper assumption and 0.125 in bleed. Official template overlay and barcode safe zone not verified.
+- English listing and checklist prepared. PDF binaries and contact sheet are in the local ZIP; they are not uploaded to GitHub.
+- Status: DRAFT / NOT READY. Vector artwork needs human art-direction review; KDP Print Previewer not run.
+- [Edition notes](./editions/2027-01-02-school-days/README.md) · [Listing](./editions/2027-01-02-school-days/AMAZON_KDP_LISTING.md) · [Checklist](./editions/2027-01-02-school-days/KDP_CHECKLIST.md)
